@@ -1,3 +1,4 @@
+<img width="6000" height="1377" alt="MOD3_panel_6000x1377" src="https://github.com/user-attachments/assets/0f5a0afb-226d-49c4-82e2-1316975d6435" />
 <img width="3000" height="896" alt="MOD3_panel_open_3000x896" src="https://github.com/user-attachments/assets/321e3f47-cddf-40cd-8ca0-ee34e0b666a6" />
 <img width="3000" height="896" alt="MOD3FX_panel_open_3000x896" src="https://github.com/user-attachments/assets/428a1cda-8e17-4c6a-ac9f-b736ab798a13" />
 
